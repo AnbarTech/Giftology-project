@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Giftology - Smart Gift Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #fffaf6;
+      color: #333;
+    }
+
+    header {
+      padding: 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #000;
+      padding: 10px 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      height: 50px;
+      width: 120px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #fff;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: #ff6f61;
+    }
+
+    .hero {
+      background-color: #fffaf6;
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #ff6f61;
+      margin-bottom: 20px;
+      animation: fadeIn 1.5s ease-in-out;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .text {
+      flex: 1;
+    }
+
+    .text h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.5rem;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .cta-button {
+      margin-top: 20px;
+      background: #fff;
+      color: #ff6f61;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background: #ff6f61;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .testimonial-heading {
+      text-align: center;
+      font-size: 1.8rem;
+      color: #ff6f61;
+      margin: 20px 0 15px;
+      font-weight: bold;
+    }
+
+    .testimonial-box {
+      padding: 20px;
+      margin: auto;
+      max-width: 700px;
+      background-color: #fff0eb;
+      border-radius: 12px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+      text-align: center;
+      font-style: italic;
+      font-size: 1.2rem;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="https://thegiftologyco.com/cdn/shop/files/logo_file.jpg?height=628&pad_color=ffffff&v=1732695759&width=1200" alt="Giftology Logo">
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Giftology</h1>
+    <div class="hero-content">
+      <div class="text">
+        <h2>
+          Every gift tells a story.<br>
+          At Giftology, we help you tell it beautifully.<br>
+          From birthdays to big days, find gifts that matter.<br>
+          Thoughtful, memorable, and wrapped with love.<br>
+          Let your gifts speak your heart.<br>
+          Because giving is an art — and we master it.
+        </h2>
+        <a href="products.html"><button class="cta-button">Shop Now</button></a>
+      </div>
+      <div class="image">
+        <img src="https://www.realsimple.com/thmb/1nO0GmEuF87RSxFBmTWtfo6TZW0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/the-best-gift-giver-GettyImages-1706575747-2089a300e6594496b7f558585a4baefb.jpg" alt="Gift Image">
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <p style="text-align: center; color: #ff914d; font-size: 1.2rem; font-weight: 600; margin-bottom: 5px;">
+      Discover how our gifts make moments magical ✨
+    </p>
+    <h3 class="testimonial-heading">What Our Customers Say</h3>
+    <div class="testimonial-box">
+      <p id="testimonial">“Giftology made my sister's birthday unforgettable!”</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Giftology. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const testimonials = [
+      "“Giftology made my sister's birthday unforgettable!”",
+      "“I found the perfect anniversary gift — thank you Giftology!”",
+      "“Loved the fast delivery and cute packaging.”"
+    ];
+    let i = 0;
+    setInterval(() => {
+      document.getElementById('testimonial').innerText = testimonials[i];
+      i = (i + 1) % testimonials.length;
+    }, 3000);
+  </script>
+</body>
+</html>
